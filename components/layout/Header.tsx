@@ -35,12 +35,7 @@ export default function Header({ profile }: HeaderProps) {
         
         {/* Brand */}
         <Link href="/dashboard" className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-indigo-400 flex items-center justify-center shadow-lg shadow-indigo-500/20">
-            <i className="fa-solid fa-layer-group text-white text-sm"></i>
-          </div>
-          <span className="text-xl font-bold tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">
-            SplitFlow
-          </span>
+          <img src="/logo.png" alt="SplitFlow Logo" className="h-10 w-auto object-contain rounded-xl overflow-hidden shadow-lg shadow-indigo-500/20" />
         </Link>
         
         {/* Desktop Nav */}
